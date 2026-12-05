@@ -61,5 +61,5 @@ I also interned at Previo and BIM Project as a developer.
     <li><a href='https://twitter.com/zouharvi'>Twitter/X</a></li>
     <li><a href="https://www.linkedin.com/in/vil%C3%A9m-zouhar-192988288/">LinkedIn</a></li>
     <li><a href='https://www.youtube.com/@VilemZouhar'>YouTube</a></li>
-    <li><a href='mailto:vilem.zouhar@gmail.com'>Email</a></li>
+    <li><a href='mailto:vilem.zouhar@gmail.com'>Email</a><span style="font-size: small;">Due to high volumes, I'm not replying to AI-generated or AI-templated emails.</span></li>
 </ul>
